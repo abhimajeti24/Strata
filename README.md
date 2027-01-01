@@ -1,8 +1,27 @@
 # STRATA - Architecture & Spatial Practice
 
+[![CI](https://github.com/abhimajeti24/Strata/actions/workflows/ci.yml/badge.svg)](https://github.com/abhimajeti24/Strata/actions/workflows/ci.yml)
+
+**[Open the live site](https://strata-one-plum.vercel.app)**
+
+![Scrolling from the hero into the manifesto: the house comes apart piece by piece while the text fills in](docs/scroll.gif)
+
 A one-page site for a fictional architecture studio, built as a drawing set: every section is a numbered sheet (DWG 00-07), annotated in mono and dimensioned with 1px hairlines. The brand thesis, *we build silence into cities*, is told through one object: a procedural modernist house that stands complete in the hero, comes apart piece by piece (cantilever, roof, core, walls, columns, slabs) as you scroll the manifesto, like an exploded axonometric drawn live, and returns as the stacked-strata mark in the footer.
 
-**Live:** _deploy URL_ · **Category:** Architecture firm
+| Selected works, pinned horizontal scroll | Floor plan that draws itself |
+| --- | --- |
+| ![Project cards in a horizontal row](docs/works.jpg) | ![Floor plan of Cadence House with grid, doors and dimensions](docs/plan.jpg) |
+
+## Run it locally
+
+Needs Node.js 20 or newer. No environment variables.
+
+```bash
+npm install
+npm run dev      # http://localhost:3000
+```
+
+`npm run lint` and `npm run build` (which also type-checks) are what CI runs.
 
 ## Stack, and why
 
@@ -47,7 +66,7 @@ components/
   canvas/       MonolithScene (visibility + fallback) · MonolithCanvas · House
   layout/       Nav · Preloader
   sections/     Hero · Manifesto · Works · FeaturedProject · Numbers · Philosophy · Contact
-  ui/           MagneticButton · RevealText · DimensionLine · AnnotationLabel
+  ui/           MagneticButton · DimensionLine · AnnotationLabel
 hooks/          useReducedMotion
 lib/            gsap (single registration + custom ease) · monolithStore · reveal · data/projects
 ```
@@ -61,11 +80,6 @@ Every GSAP animation lives in a `useGSAP` context scoped to its component and re
 - Zero CLS: intrinsic image dimensions, `font-display: swap`
 - No videos, no Lottie, no analytics
 
-## Local setup
+## Credits
 
-```bash
-npm install
-npm run dev
-```
-
-Photography: Unsplash (architecture, recolored to the brand's monochrome system in CSS).
+Photography from Unsplash, recolored to the brand's monochrome system in CSS. The studio, its projects, clients and figures are invented.
