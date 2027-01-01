@@ -198,7 +198,7 @@ function WorkCard({ project }: { project: Project }) {
         </div>
       </div>
 
-      <h3 className="type-display mt-3.5 text-[22px] font-bold tracking-[-0.01em] text-graphite lg:text-2xl">
+      <h3 className="type-display mt-3.5 text-[22px] font-bold tracking-[-0.01em] text-graphite lg:text-[20px]">
         {project.title}
       </h3>
       <p className="type-mono mt-1.5 text-rebar">

@@ -67,6 +67,7 @@ export function Nav() {
 
       <div
         id="mobile-menu"
+        inert={!open}
         className={`lg:hidden fixed inset-0 z-40 bg-graphite transition-opacity duration-300 ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}

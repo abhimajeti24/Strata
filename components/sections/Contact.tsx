@@ -94,7 +94,7 @@ export function Contact() {
           magnetSelector="[data-arrow]"
           className="group inline-block"
         >
-          <span className="type-display block font-extrabold leading-[0.95] text-limewash text-[clamp(2.6rem,11vw,4rem)] lg:text-[min(8vw,115px)]">
+          <span className="type-display block font-extrabold leading-[0.95] text-limewash text-[clamp(2.6rem,11vw,4rem)] lg:text-[min(6.8vw,115px)]">
             Start a project{" "}
             <span
               data-arrow
